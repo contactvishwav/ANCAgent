@@ -1,0 +1,34 @@
+# API keys and secrets - NEVER commit these
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Logs (contain interaction data)
+logs/*.jsonl
+
+# Chroma vector DB cache
+.chroma/
+chroma_db/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

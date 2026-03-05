@@ -1,0 +1,24 @@
+# =============================================================================
+# ANC Agent - Dependencies
+# Every dependency here has a specific, justified purpose.
+# =============================================================================
+
+# LLM providers
+anthropic>=0.40.0        # Claude Sonnet 4.6 (generation) + Haiku (classification/validation)
+openai>=1.30.0           # text-embedding-3-large for WHO guideline indexing only
+
+# Vector database (local, in-memory, no external service)
+chromadb>=0.5.0          # Semantic search over WHO guidelines
+
+# Web UI
+streamlit>=1.35.0        # Chat interface with native st.chat_message support
+
+# Data & evaluation
+pandas>=2.2.0            # Test case results tables
+matplotlib>=3.8.0        # Before/after evaluation charts
+seaborn>=0.13.0          # Chart styling
+numpy>=1.26.0            # Numerical operations for scoring
+
+# Utilities
+python-dotenv>=1.0.0     # Load API keys from .env file
+jupyter>=1.0.0           # Evaluation notebook

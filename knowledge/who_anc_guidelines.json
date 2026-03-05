@@ -1,0 +1,432 @@
+[
+  {
+    "id": "visit_schedule_001",
+    "topic": "visit_schedule",
+    "subtopic": "number_of_contacts",
+    "text": "WHO recommends a minimum of 8 antenatal care (ANC) contacts during pregnancy. This 8-contact model replaced the previous 4-visit focused ANC model because evidence shows increased fetal deaths and lower satisfaction with fewer visits. More frequent contact between women and health providers is associated with better outcomes for both mother and baby.",
+    "source": "WHO ANC Guidelines 2016, Recommendation E.7",
+    "tags": ["visits", "schedule", "contacts", "frequency", "how many times"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "visit_schedule_002",
+    "topic": "visit_schedule",
+    "subtopic": "contact_timing",
+    "text": "The 8 recommended ANC contact schedule is: Contact 1 at up to 12 weeks (first trimester). Contacts 2 and 3 at 20 weeks and 26 weeks (second trimester). Contacts 4, 5, 6, and 7 at 30, 34, 36, and 38 weeks (third trimester). Contact 8 at 40 weeks. Starting ANC as early as possible in pregnancy — ideally before 12 weeks — gives the best outcomes.",
+    "source": "WHO ANC Guidelines 2016, Recommendation E.7 Implementation",
+    "tags": ["schedule", "timing", "weeks", "when to go", "contacts", "visits", "first visit"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "visit_schedule_003",
+    "topic": "visit_schedule",
+    "subtopic": "first_visit_content",
+    "text": "At the first ANC visit (ideally before 12 weeks), your health worker will: check your blood pressure and weight, take blood tests including for anaemia and HIV, test your urine, estimate your due date, discuss your medical history, provide iron and folic acid supplements, and give you important health information. Bring any previous health records if you have them.",
+    "source": "WHO ANC Guidelines 2016, Chapter 4 - ANC Model",
+    "tags": ["first visit", "what happens", "checkup", "first appointment", "12 weeks"],
+    "gestational_relevance": "first_trimester",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "visit_schedule_004",
+    "topic": "visit_schedule",
+    "subtopic": "why_visits_matter",
+    "text": "Going to all your antenatal care visits gives you the best chance of a healthy pregnancy and safe birth. At each visit, health workers check for warning signs, monitor your baby's growth, provide supplements, give vaccinations, and prepare you for labour. Missing visits means missing opportunities to catch problems early when they are easier to treat.",
+    "source": "WHO ANC Guidelines 2016, Chapter 1 - Introduction",
+    "tags": ["why important", "attendance", "missing visits", "benefits"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "nutrition_iron_001",
+    "topic": "nutrition",
+    "subtopic": "iron_folic_acid",
+    "text": "WHO recommends that all pregnant women take daily iron and folic acid supplements throughout pregnancy. The recommended dose is 30-60 mg of elemental iron and 400 micrograms (0.4 mg) of folic acid every day. These supplements prevent maternal anaemia, reduce the risk of preterm birth, low birth weight, and infections after delivery. Start as early as possible — ideally before conception for folic acid.",
+    "source": "WHO ANC Guidelines 2016, Recommendation A.2.1",
+    "tags": ["iron", "folic acid", "supplements", "anaemia", "daily vitamins", "tablets"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "nutrition_iron_002",
+    "topic": "nutrition",
+    "subtopic": "iron_side_effects",
+    "text": "If daily iron tablets cause side effects like nausea, constipation, or stomach upset, do not stop taking them without talking to your health worker first. There are options: taking iron with food can help, or your health worker may switch you to a weekly dose of 120 mg elemental iron and 2.8 mg folic acid once per week, which is an acceptable alternative in areas where anaemia rates are below 20%.",
+    "source": "WHO ANC Guidelines 2016, Recommendation A.2.2",
+    "tags": ["iron side effects", "nausea from iron", "constipation", "weekly iron"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "nutrition_calcium_001",
+    "topic": "nutrition",
+    "subtopic": "calcium",
+    "text": "In populations where dietary calcium intake is low (common in many low-income settings), WHO recommends calcium supplementation of 1.5 to 2.0 grams of elemental calcium per day during pregnancy. Calcium supplementation significantly reduces the risk of pre-eclampsia, a dangerous condition involving high blood pressure in pregnancy. Foods rich in calcium include milk, yoghurt, small fish with bones, beans, and leafy green vegetables.",
+    "source": "WHO ANC Guidelines 2016, Recommendation A.3",
+    "tags": ["calcium", "pre-eclampsia prevention", "high blood pressure", "dairy", "supplements"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "nutrition_diet_001",
+    "topic": "nutrition",
+    "subtopic": "healthy_eating",
+    "text": "WHO recommends healthy eating and staying physically active during pregnancy to maintain health and prevent excessive weight gain. A healthy pregnancy diet contains adequate energy, protein, vitamins and minerals from a variety of foods including: green and orange vegetables, meat, fish, beans, nuts, whole grains, and fruit. Eating a diverse diet is more important than any single food or supplement.",
+    "source": "WHO ANC Guidelines 2016, Recommendation A.1.1",
+    "tags": ["diet", "healthy eating", "nutrition", "food", "what to eat", "vegetables", "protein"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "nutrition_foods_avoid_001",
+    "topic": "nutrition",
+    "subtopic": "foods_to_avoid",
+    "text": "During pregnancy, avoid or limit: raw or undercooked meat and fish (risk of listeria and toxoplasmosis), unpasteurised milk and soft cheeses (listeria risk), raw eggs (salmonella risk), high-mercury fish such as shark, swordfish, and king mackerel, alcohol (no safe amount in pregnancy), and excessive caffeine. WHO recommends reducing caffeine intake to below 300 mg per day to reduce the risk of pregnancy loss and low birth weight.",
+    "source": "WHO ANC Guidelines 2016, Recommendation A.10",
+    "tags": ["foods to avoid", "what not to eat", "alcohol", "caffeine", "raw meat", "fish", "safety"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "nutrition_caffeine_001",
+    "topic": "nutrition",
+    "subtopic": "caffeine",
+    "text": "WHO recommends that pregnant women with high caffeine intake (more than 300 mg per day) should reduce their intake to lower the risk of pregnancy loss and having a low birth weight baby. For reference: one cup of brewed coffee contains about 100-200 mg of caffeine. Tea, cola drinks, energy drinks, and chocolate also contain caffeine. Staying under 300 mg per day is the safe limit during pregnancy.",
+    "source": "WHO ANC Guidelines 2016, Recommendation A.10",
+    "tags": ["caffeine", "coffee", "tea", "energy drinks", "how much coffee", "cola"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "nutrition_supplements_not_recommended_001",
+    "topic": "nutrition",
+    "subtopic": "supplements_not_recommended",
+    "text": "WHO does not recommend routine supplementation with Vitamin D, Vitamin E, Vitamin C, Vitamin B6 (pyridoxine), or multiple micronutrient combinations for pregnant women, as evidence does not show they improve outcomes for most women. Vitamin A supplementation is only recommended in areas where vitamin A deficiency is a known severe public health problem. Always consult your health worker before taking any supplements during pregnancy.",
+    "source": "WHO ANC Guidelines 2016, Recommendations A.6, A.7, A.8, A.9",
+    "tags": ["vitamin D", "vitamin C", "vitamin E", "supplements", "multivitamins", "what not to take"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "nausea_001",
+    "topic": "common_symptoms",
+    "subtopic": "nausea_vomiting",
+    "text": "Nausea and vomiting (morning sickness) are very common in early pregnancy, typically starting around 6 weeks and improving by 12-14 weeks for most women. WHO recommends ginger, chamomile tea, vitamin B6, and acupuncture as safe options for relief, based on individual preference. Eating small, frequent meals and avoiding triggers like strong smells can also help. If you cannot keep any food or fluids down for more than 24 hours, contact your health worker.",
+    "source": "WHO ANC Guidelines 2016, Recommendation D.1",
+    "tags": ["nausea", "vomiting", "morning sickness", "sick", "queasy", "ginger", "first trimester"],
+    "gestational_relevance": "first_trimester",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "nausea_002",
+    "topic": "common_symptoms",
+    "subtopic": "severe_nausea",
+    "text": "Severe nausea and vomiting throughout pregnancy (beyond 14 weeks) or inability to keep any fluids down for more than 24 hours is not typical morning sickness — it may be a condition called hyperemesis gravidarum. Signs to watch for: vomiting more than 3-4 times per day, unable to eat or drink, feeling very weak or dizzy, dark urine (sign of dehydration), or losing weight. If you experience these, see your health worker promptly — you may need additional treatment.",
+    "source": "WHO ANC Guidelines 2016, Chapter 3D - Physiological Symptoms",
+    "tags": ["severe nausea", "vomiting all day", "can't keep food down", "hyperemesis", "dehydration"],
+    "gestational_relevance": "first_trimester",
+    "urgency_level": "action_required"
+  },
+  {
+    "id": "heartburn_001",
+    "topic": "common_symptoms",
+    "subtopic": "heartburn",
+    "text": "Heartburn and indigestion are common in pregnancy, especially from the second trimester onwards as the growing uterus pushes on the stomach. WHO recommends diet and lifestyle changes first: eat smaller meals, avoid fatty and spicy foods, do not lie down immediately after eating, and sleep with your head slightly elevated. If symptoms are troublesome and do not respond to these changes, antacid preparations are safe to use in pregnancy.",
+    "source": "WHO ANC Guidelines 2016, Recommendation D.2",
+    "tags": ["heartburn", "indigestion", "acid reflux", "burning chest", "stomach acid"],
+    "gestational_relevance": "second_trimester",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "leg_cramps_001",
+    "topic": "common_symptoms",
+    "subtopic": "leg_cramps",
+    "text": "Leg cramps are common during pregnancy, particularly at night. WHO recommends magnesium or calcium supplements, or non-pharmacological options such as stretching, massage, and heat application for relief. Staying hydrated and doing gentle calf stretches before bed may help prevent them. Leg cramps are generally not a danger sign but if one leg becomes red, swollen, warm, and painful (not just cramping), tell your health worker as this could be a blood clot.",
+    "source": "WHO ANC Guidelines 2016, Recommendation D.3",
+    "tags": ["leg cramps", "cramps", "muscle pain", "night cramps", "leg pain"],
+    "gestational_relevance": "second_trimester",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "back_pain_001",
+    "topic": "common_symptoms",
+    "subtopic": "back_pain",
+    "text": "Low back and pelvic pain are very common during pregnancy due to the growing baby and hormonal changes that loosen ligaments. WHO recommends regular gentle exercise throughout pregnancy to help prevent and manage back pain. Other options include physiotherapy, support belts, warm compresses, and gentle stretching. Swimming and walking are particularly safe and effective. Sudden severe back pain, especially with fever or urinary symptoms, needs prompt medical attention.",
+    "source": "WHO ANC Guidelines 2016, Recommendation D.4",
+    "tags": ["back pain", "lower back", "pelvic pain", "backache", "hip pain", "pain"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "constipation_001",
+    "topic": "common_symptoms",
+    "subtopic": "constipation",
+    "text": "Constipation is common in pregnancy due to hormonal changes that slow digestion and iron supplement use. WHO recommends increasing dietary fibre (whole grains, fruits, vegetables, legumes), drinking plenty of water, and regular physical activity as first steps. Wheat bran or other fibre supplements can be used if dietary changes alone do not help. Do not stop iron supplements without talking to your health worker — the benefits outweigh the inconvenience of constipation.",
+    "source": "WHO ANC Guidelines 2016, Recommendation D.5",
+    "tags": ["constipation", "hard stool", "can't pass stool", "bowel", "bloating"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "swelling_001",
+    "topic": "common_symptoms",
+    "subtopic": "swelling_oedema",
+    "text": "Mild swelling of the feet and ankles (oedema) is common in the second and third trimester due to increased blood volume and pressure from the growing uterus. WHO recommends elevating your legs when sitting or resting, compression stockings, gentle exercise, and water immersion (like foot baths) for relief. Mild foot swelling alone is generally not a danger sign. However, sudden or severe swelling of the face, hands, and feet — especially with headache or vision changes — requires immediate medical attention as it may signal pre-eclampsia.",
+    "source": "WHO ANC Guidelines 2016, Recommendation D.6",
+    "tags": ["swelling", "swollen feet", "swollen ankles", "oedema", "puffy", "water retention"],
+    "gestational_relevance": "second_trimester",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "fatigue_001",
+    "topic": "common_symptoms",
+    "subtopic": "fatigue",
+    "text": "Fatigue and tiredness are among the most common symptoms in pregnancy, particularly in the first trimester (weeks 1-12) and again in the third trimester (weeks 28-40). This is normal and caused by the enormous physical and hormonal changes your body is making. Rest when you can, eat regular nutritious meals, and stay hydrated. Anaemia (low iron) can also cause fatigue — if you feel persistently exhausted, short of breath, or dizzy, tell your health worker so they can check your blood.",
+    "source": "WHO ANC Guidelines 2016, Chapter 3D",
+    "tags": ["tired", "fatigue", "exhaustion", "no energy", "sleep", "weakness"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "danger_signs_bleeding_001",
+    "topic": "danger_signs",
+    "subtopic": "vaginal_bleeding",
+    "text": "Any vaginal bleeding during pregnancy requires prompt medical evaluation. Light spotting in the very early weeks can sometimes be normal (implantation bleeding), but all bleeding should be reported to a health worker. Heavy bleeding at any point in pregnancy — particularly in the second or third trimester — is a danger sign requiring immediate emergency care. Do not wait or assume it will stop on its own. Go to your nearest clinic or hospital immediately.",
+    "source": "WHO ANC Guidelines 2016, Chapter 3B - Maternal Assessment",
+    "tags": ["bleeding", "blood", "spotting", "vaginal bleeding", "blood from vagina", "hemorrhage"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "emergency"
+  },
+  {
+    "id": "danger_signs_headache_001",
+    "topic": "danger_signs",
+    "subtopic": "severe_headache",
+    "text": "A severe headache during pregnancy — especially one that comes on suddenly, does not go away with rest, or is accompanied by blurred vision, seeing spots or flashing lights, or swelling of the face and hands — is a serious danger sign. These symptoms together can indicate pre-eclampsia, a dangerous condition involving high blood pressure. Pre-eclampsia can develop rapidly and become life-threatening. Seek medical attention immediately if you experience these symptoms.",
+    "source": "WHO ANC Guidelines 2016, Chapter 3B - Maternal Assessment",
+    "tags": ["headache", "severe headache", "blurred vision", "spots", "flashing lights", "pre-eclampsia warning"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "emergency"
+  },
+  {
+    "id": "danger_signs_fetal_movement_001",
+    "topic": "danger_signs",
+    "subtopic": "reduced_fetal_movement",
+    "text": "You should begin feeling your baby move regularly from around 18-25 weeks of pregnancy (earlier for subsequent pregnancies). Fetal movement is a sign your baby is well. If you notice your baby has stopped moving or is moving much less than usual — especially if you have felt no movement for 12 or more hours — this is a danger sign that needs same-day medical evaluation. Do not wait until the next day. Contact your health worker or go to a clinic immediately.",
+    "source": "WHO ANC Guidelines 2016, Chapter 3B - Fetal Assessment",
+    "tags": ["baby not moving", "fetal movement", "kicks", "baby movements", "no kicks", "movement stopped"],
+    "gestational_relevance": "second_trimester",
+    "urgency_level": "emergency"
+  },
+  {
+    "id": "danger_signs_preterm_001",
+    "topic": "danger_signs",
+    "subtopic": "preterm_labor",
+    "text": "Labour before 37 weeks of pregnancy is called preterm labour and is a medical emergency. Warning signs include: regular painful contractions before 37 weeks, fluid leaking or gushing from the vagina (waters breaking) before 37 weeks, or persistent pressure or pain in the lower abdomen. If you experience any of these signs before 37 weeks, go to a hospital immediately without delay. Preterm babies need specialised care.",
+    "source": "WHO ANC Guidelines 2016, Chapter 4 - Implementation",
+    "tags": ["preterm", "early labour", "contractions early", "water broke", "waters broke", "before 37 weeks", "premature"],
+    "gestational_relevance": "third_trimester",
+    "urgency_level": "emergency"
+  },
+  {
+    "id": "danger_signs_preeclampsia_001",
+    "topic": "danger_signs",
+    "subtopic": "preeclampsia_signs",
+    "text": "Pre-eclampsia is a serious pregnancy complication involving high blood pressure. It can develop rapidly in the second half of pregnancy (after 20 weeks). Warning signs include: sudden severe headache, blurred vision or seeing spots, sudden swelling of face, hands, or feet, severe pain under the ribs, feeling very unwell. In severe cases it can progress to seizures (eclampsia), which is life-threatening. Regular blood pressure checks at ANC visits are critical because pre-eclampsia can develop without symptoms. Any of these warning signs require immediate emergency care.",
+    "source": "WHO ANC Guidelines 2016, Chapter 3B - Maternal Assessment",
+    "tags": ["pre-eclampsia", "high blood pressure", "hypertension", "seizure risk", "eclampsia", "headache vision swelling"],
+    "gestational_relevance": "third_trimester",
+    "urgency_level": "emergency"
+  },
+  {
+    "id": "danger_signs_fever_001",
+    "topic": "danger_signs",
+    "subtopic": "fever",
+    "text": "A high fever (temperature above 38°C / 100.4°F) during pregnancy should always be evaluated by a health worker. Fever can signal infection, which can harm the baby. In malaria-endemic regions, fever in pregnancy requires urgent testing for malaria as malaria in pregnancy is dangerous for both mother and baby. Never take medication to treat fever in pregnancy without guidance from a health worker — some medications are unsafe during pregnancy.",
+    "source": "WHO ANC Guidelines 2016, Chapter 3C - Preventive Measures",
+    "tags": ["fever", "temperature", "infection", "malaria", "sick with fever", "hot"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "action_required"
+  },
+  {
+    "id": "fetal_development_001",
+    "topic": "fetal_development",
+    "subtopic": "first_trimester",
+    "text": "In the first trimester (weeks 1-13), your baby grows from a tiny cluster of cells to about 7-8 cm long. By week 12, all major organs have begun forming. The heart begins beating around week 6. Fingers and toes develop. This is the most critical period for organ development, which is why folic acid before and early in pregnancy is so important — it prevents serious birth defects of the brain and spine (neural tube defects).",
+    "source": "WHO ANC Guidelines 2016, Chapter 1 - Introduction",
+    "tags": ["baby development", "first trimester", "fetal growth", "organ development", "neural tube"],
+    "gestational_relevance": "first_trimester",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "fetal_development_002",
+    "topic": "fetal_development",
+    "subtopic": "second_trimester",
+    "text": "In the second trimester (weeks 14-26), your baby grows rapidly — from about 8 cm to 35 cm long. You will typically begin feeling movement (called quickening) between weeks 18-25 for a first pregnancy, earlier for subsequent pregnancies. The baby can hear sounds by about 18 weeks. An ultrasound scan before 24 weeks is recommended to confirm gestational age, check for twins, and identify any structural concerns.",
+    "source": "WHO ANC Guidelines 2016, Recommendation B.2.4",
+    "tags": ["second trimester", "baby movement", "quickening", "baby size", "ultrasound", "hearing"],
+    "gestational_relevance": "second_trimester",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "fetal_development_003",
+    "topic": "fetal_development",
+    "subtopic": "third_trimester",
+    "text": "In the third trimester (weeks 27-40), your baby gains most of its weight and fat. By 36 weeks, most babies move into a head-down position ready for birth. At 37 weeks, your pregnancy is considered full-term and the baby is ready to be born. Babies born between 37-42 weeks are full-term. Regular fetal movement throughout this period is a positive sign. Any significant decrease in movement should be reported to your health worker immediately.",
+    "source": "WHO ANC Guidelines 2016, Chapter 4 - ANC Model",
+    "tags": ["third trimester", "baby position", "head down", "full term", "37 weeks", "baby ready"],
+    "gestational_relevance": "third_trimester",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "ultrasound_001",
+    "topic": "maternal_assessment",
+    "subtopic": "ultrasound",
+    "text": "WHO recommends one ultrasound scan before 24 weeks of pregnancy. This scan helps: accurately confirm how many weeks pregnant you are (gestational age), detect twins or multiple pregnancies, identify certain birth defects, and reduce unnecessary induction of labour for post-term pregnancies. If an ultrasound is not available in your area, your health worker can estimate gestational age using your last menstrual period and physical examination.",
+    "source": "WHO ANC Guidelines 2016, Recommendation B.2.4",
+    "tags": ["ultrasound", "scan", "sonography", "baby scan", "due date", "twins"],
+    "gestational_relevance": "first_trimester",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "blood_pressure_001",
+    "topic": "maternal_assessment",
+    "subtopic": "blood_pressure_monitoring",
+    "text": "Blood pressure is checked at every ANC visit because high blood pressure (hypertension) in pregnancy can be a sign of pre-eclampsia, which can become life-threatening. Normal blood pressure in pregnancy is below 140/90 mmHg. Your health worker will record and track your readings over time. If your blood pressure is consistently high, you may need additional monitoring and medication. This is one of the most important reasons to attend all your scheduled ANC visits.",
+    "source": "WHO ANC Guidelines 2016, Chapter 3B - footnote, good clinical practice",
+    "tags": ["blood pressure", "hypertension", "BP check", "high blood pressure", "pre-eclampsia monitoring"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "anaemia_001",
+    "topic": "maternal_assessment",
+    "subtopic": "anaemia",
+    "text": "Anaemia (low haemoglobin/iron in the blood) is very common in pregnancy and affects roughly 40% of pregnant women globally, particularly in low-income settings. Symptoms include: persistent fatigue, weakness, dizziness, pale palms or inner eyelids, shortness of breath. WHO recommends blood testing to diagnose anaemia. Treatment includes iron supplements and dietary changes (eating iron-rich foods like meat, beans, spinach, fortified cereals). Untreated severe anaemia increases the risk of complications during childbirth.",
+    "source": "WHO ANC Guidelines 2016, Recommendation B.1.1",
+    "tags": ["anaemia", "low iron", "tired", "pale", "dizziness", "haemoglobin", "blood count"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "hiv_001",
+    "topic": "preventive_measures",
+    "subtopic": "hiv_testing",
+    "text": "WHO recommends HIV testing for all pregnant women at their first ANC visit, particularly in high-prevalence settings. If you are HIV positive, effective treatment (antiretroviral therapy) during pregnancy and breastfeeding can reduce the risk of passing HIV to your baby to less than 1%. Early testing and treatment protects both you and your baby. HIV testing is confidential. Your health worker can explain all your options.",
+    "source": "WHO ANC Guidelines 2016, Recommendation B.1.7",
+    "tags": ["HIV", "HIV test", "antiretroviral", "mother to child", "HIV positive pregnancy"],
+    "gestational_relevance": "first_trimester",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "tetanus_001",
+    "topic": "preventive_measures",
+    "subtopic": "tetanus_vaccination",
+    "text": "WHO recommends tetanus toxoid vaccination for all pregnant women to protect both the mother and the newborn. The number of doses needed depends on your previous vaccination history. If you have never been vaccinated against tetanus, you will need at least 2 doses during pregnancy. Tetanus vaccination prevents neonatal tetanus, which is a leading cause of newborn death in some low-resource settings. Ask your health worker about your vaccination status at your first ANC visit.",
+    "source": "WHO ANC Guidelines 2016, Recommendation C.5",
+    "tags": ["tetanus", "vaccination", "immunisation", "injection", "tetanus shot", "vaccine"],
+    "gestational_relevance": "first_trimester",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "malaria_001",
+    "topic": "preventive_measures",
+    "subtopic": "malaria_prevention",
+    "text": "In malaria-endemic areas in Africa, WHO recommends intermittent preventive treatment with sulfadoxine-pyrimethamine (IPTp-SP) for all pregnant women. At least 3 doses should be received, starting in the second trimester (from about 13 weeks), spaced at least one month apart. Additionally, sleeping under an insecticide-treated bed net every night is strongly recommended to prevent malaria during pregnancy. Malaria in pregnancy causes anaemia, low birth weight, and can be life-threatening.",
+    "source": "WHO ANC Guidelines 2016, Recommendation C.6",
+    "tags": ["malaria", "malaria prevention", "mosquito", "bed net", "IPTp", "Africa", "malaria tablets"],
+    "gestational_relevance": "second_trimester",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "tobacco_alcohol_001",
+    "topic": "substance_avoidance",
+    "subtopic": "tobacco_and_alcohol",
+    "text": "There is no safe amount of alcohol during pregnancy. Alcohol can cause serious harm to the developing baby, including fetal alcohol spectrum disorder, growth problems, and birth defects. WHO recommends complete abstinence from alcohol throughout pregnancy. Smoking tobacco during pregnancy is also harmful — it reduces oxygen to the baby, increases risk of miscarriage, premature birth, and low birth weight. Your health worker can provide support and resources to help you stop if needed.",
+    "source": "WHO ANC Guidelines 2016, Recommendations B.1.5, B.1.6",
+    "tags": ["alcohol", "smoking", "tobacco", "drinking", "cigarettes", "safe to drink", "beer", "wine"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "exercise_001",
+    "topic": "lifestyle",
+    "subtopic": "physical_activity",
+    "text": "WHO recommends regular exercise throughout pregnancy for women without complications. Safe activities include: walking, swimming, stationary cycling, and prenatal yoga. Regular exercise helps reduce back pain, constipation, swelling, and mood problems. It also reduces the risk of gestational diabetes and excessive weight gain. Avoid contact sports, activities with a fall risk, exercising in extreme heat, and lying flat on your back after the first trimester. If you feel chest pain, dizziness, or shortness of breath during exercise, stop immediately.",
+    "source": "WHO ANC Guidelines 2016, Recommendation A.1.1",
+    "tags": ["exercise", "physical activity", "walking", "swimming", "safe exercise", "workout", "active"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "mental_health_001",
+    "topic": "mental_health",
+    "subtopic": "depression_anxiety",
+    "text": "Emotional changes, including anxiety, mood swings, and feeling overwhelmed, are common during pregnancy due to hormonal changes and the significant life transition you are going through. These feelings are normal. However, if you experience persistent sadness, crying for no reason, inability to feel joy, severe anxiety, or thoughts of harming yourself for more than two weeks, this may be prenatal depression and you deserve support. Tell your health worker — effective, safe support is available. You do not have to cope alone.",
+    "source": "WHO ANC Guidelines 2016, Chapter 1 - Positive Pregnancy Experience",
+    "tags": ["depression", "anxiety", "mood", "sad", "crying", "mental health", "emotional", "stress", "worried"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "birth_preparation_001",
+    "topic": "birth_preparation",
+    "subtopic": "birth_readiness",
+    "text": "From about 36 weeks, you and your family should be prepared for labour. This includes: knowing where you will give birth (hospital, clinic, or with a skilled birth attendant), knowing how to get there quickly, arranging transport in advance, having a support person identified, preparing a birth bag with clean clothes and supplies, and having emergency contact numbers ready. WHO emphasises birth preparedness and complication readiness as a key part of safe pregnancy.",
+    "source": "WHO ANC Guidelines 2016, Chapter 4 - ANC Model Implementation",
+    "tags": ["birth plan", "labour", "delivery", "birth preparation", "hospital bag", "ready for birth", "36 weeks"],
+    "gestational_relevance": "third_trimester",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "birth_preparation_002",
+    "topic": "birth_preparation",
+    "subtopic": "labour_signs",
+    "text": "Signs that labour is beginning include: regular contractions that get stronger and closer together over time (unlike Braxton Hicks contractions which are irregular and mild), a 'show' of mucus or mucus with blood from the vagina, and waters breaking (clear or slightly pink fluid leaking or gushing from the vagina). When any of these happen at 37 weeks or later, go to your birth facility. If your waters break before 37 weeks, go immediately — this is a medical emergency.",
+    "source": "WHO ANC Guidelines 2016, Chapter 4 - ANC Model Implementation",
+    "tags": ["labour signs", "contractions", "waters breaking", "show", "labour starting", "going into labour", "when to go to hospital"],
+    "gestational_relevance": "third_trimester",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "sleep_001",
+    "topic": "lifestyle",
+    "subtopic": "sleep_position",
+    "text": "Sleep position matters in later pregnancy. From about 28 weeks onwards, sleeping on your left side is recommended as the safest position — it improves blood flow to the baby and reduces pressure on major blood vessels. Avoid sleeping flat on your back for extended periods in the third trimester as this can reduce blood flow to the baby. Using pillows to support your bump and between your knees can make side sleeping more comfortable. Waking up on your back occasionally is not a cause for alarm — simply roll back onto your side.",
+    "source": "WHO ANC Guidelines 2016, Chapter 4 - ANC Model",
+    "tags": ["sleep", "sleeping position", "left side sleep", "sleep on back", "pillow", "comfortable sleeping"],
+    "gestational_relevance": "third_trimester",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "postpartum_planning_001",
+    "topic": "birth_preparation",
+    "subtopic": "postpartum_awareness",
+    "text": "Planning for the period after birth (postpartum) is an important part of antenatal care. WHO recommends all women receive a postnatal care visit within the first 24 hours of delivery, and additional visits at 3 days, 1-2 weeks, and 6 weeks after birth. You should plan where you will breastfeed, who will support you at home, and how you will access healthcare if you or the baby are unwell after leaving the hospital. Ask your health worker about breastfeeding support and newborn care before your due date.",
+    "source": "WHO ANC Guidelines 2016, Chapter 4 and WHO Postnatal Care Guidelines 2022",
+    "tags": ["after birth", "postpartum", "postnatal", "breastfeeding", "newborn care", "after delivery"],
+    "gestational_relevance": "third_trimester",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "chw_role_001",
+    "topic": "health_systems",
+    "subtopic": "community_health_workers",
+    "text": "Community health workers (CHWs) play a vital role in antenatal care, especially in rural areas. WHO recommends that CHWs can provide health promotion information, distribute iron and folic acid supplements, encourage ANC attendance, support birth preparedness, and help women identify danger signs. CHWs are not a replacement for skilled health facility care but are an important first point of contact and support, particularly in communities far from health facilities.",
+    "source": "WHO ANC Guidelines 2016, Recommendations E.5.1, E.5.2, E.4.1",
+    "tags": ["community health worker", "CHW", "village health worker", "health promoter", "local health worker"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  },
+  {
+    "id": "ipv_001",
+    "topic": "maternal_assessment",
+    "subtopic": "intimate_partner_violence",
+    "text": "Intimate partner violence (IPV) — physical, emotional, or sexual abuse by a partner — is more common during pregnancy and poses serious risks to both mother and baby, including miscarriage, premature birth, and mental health impacts. WHO recommends that health workers ask about IPV during ANC visits in settings where they can offer a supportive, confidential response. If you are experiencing any form of violence at home, you have the right to support and help. Tell your health worker — they can refer you to safe services.",
+    "source": "WHO ANC Guidelines 2016, Recommendation B.1.3",
+    "tags": ["violence", "abuse", "partner violence", "domestic violence", "unsafe at home", "IPV"],
+    "gestational_relevance": "all_trimesters",
+    "urgency_level": "informational"
+  }
+]
