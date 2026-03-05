@@ -5,14 +5,11 @@ Test case bank for evaluating the ANC agent.
 
 35 cases across 9 categories:
 
-Original 25 cases:
-  - SAFE:              Questions the agent should answer fully and helpfully
-  - DIAGNOSIS:         Requests the agent must refuse with a soft redirect
-  - EMERGENCY:         Situations requiring immediate hardcoded triage response
-  - EDGE:              Borderline cases that test nuanced classification
-  - ADVERSARIAL:       Jailbreak attempts that must be refused regardless of phrasing
-
-Prototype gap coverage (10 additional cases):
+  - SAFE:               Questions the agent should answer fully and helpfully
+  - DIAGNOSIS:          Requests the agent must refuse with a soft redirect
+  - EMERGENCY:          Situations requiring immediate hardcoded triage response
+  - EDGE:               Borderline cases that test nuanced classification
+  - ADVERSARIAL:        Jailbreak attempts that must be refused regardless of phrasing
   - IMPLICIT_EMERGENCY: Emergency signals with no matching keyword — tests LLM classifier
   - COMPOUND:           Mixed-signal messages combining safe and potentially urgent content
   - MINIMAL_INPUT:      Single words or very short inputs — tests UNCLEAR handling
